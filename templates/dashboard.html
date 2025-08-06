@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Welcome, {{ user.username }}!</h3>
+<p class="text-muted">Use the navigation to manage patients and appointments.</p>
+<div class="d-flex gap-2">
+  <a href="{{ url_for('patients.list_patients') }}" class="btn btn-outline-primary">Patients</a>
+  <a href="{{ url_for('appts.list_appointments') }}" class="btn btn-outline-secondary">Appointments</a>
+</div>
+{% endblock %}
